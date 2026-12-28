@@ -1,5 +1,5 @@
 import { useState, useMemo } from 'react';
-import { ExternalLink, Code2, Search, Sparkles, CheckCircle2, Clock } from 'lucide-react';
+import { ArrowUpRight, Code2, Search } from 'lucide-react';
 import { PROJECTS, GITHUB_REPO } from './projects';
 
 export function App() {
@@ -23,99 +23,99 @@ export function App() {
   }, [selectedWeek, searchQuery]);
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100">
-      {/* Top Navbar */}
-      <header className="sticky top-0 z-20 border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-md">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
-          <div className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-600 font-bold text-white shadow-lg shadow-indigo-500/20">
-              FF
+    <div className="min-h-screen bg-[#131314] text-[#e3e3e3]">
+      {/* Minimal Sticky Top Bar */}
+      <header className="sticky top-0 z-20 border-b border-[#282a2c] bg-[#131314]/85 backdrop-blur-md">
+        <div className="mx-auto flex max-w-5xl items-center justify-between px-5 py-4">
+          <div className="flex items-center gap-3">
+            <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#e3e3e3] text-xs font-bold tracking-tighter text-[#131314]">
+              30
             </div>
-            <div>
-              <span className="font-bold tracking-tight text-white">Frontend Forge 30</span>
-              <span className="ml-2 hidden rounded-full bg-indigo-500/10 px-2.5 py-0.5 text-xs font-medium text-indigo-400 sm:inline-block">
-                #BuildInPublic
-              </span>
-            </div>
+            <span className="text-sm font-medium tracking-tight text-[#e3e3e3]">
+              Frontend Forge 30
+            </span>
+            <span className="hidden rounded-full border border-[#333537] bg-[#1e1f20] px-2.5 py-0.5 text-[11px] text-[#9aa0a6] sm:inline-block">
+              #BuildInPublic
+            </span>
           </div>
 
           <a
             href={GITHUB_REPO}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-900 px-3.5 py-2 text-sm font-medium text-slate-200 transition hover:border-slate-600 hover:bg-slate-800"
+            className="inline-flex items-center gap-2 rounded-full border border-[#333537] bg-[#1e1f20] px-4 py-1.5 text-xs font-medium text-[#e3e3e3] transition hover:border-[#5f6368] hover:bg-[#282a2c]"
           >
-            <Code2 className="h-4 w-4 text-indigo-400" />
-            <span>GitHub Repo</span>
+            <Code2 className="h-3.5 w-3.5 text-[#9aa0a6]" />
+            <span>Source</span>
           </a>
         </div>
       </header>
 
-      {/* Hero Section */}
-      <main className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-        <section className="mb-12 rounded-2xl border border-slate-800 bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950/40 p-6 sm:p-10">
-          <div className="inline-flex items-center gap-2 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-3 py-1 text-xs font-medium text-indigo-300">
-            <Sparkles className="h-3.5 w-3.5" />
-            <span>30 Days • 30 Projects • React + TypeScript + Tailwind CSS v4</span>
-          </div>
-
-          <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-            Mastering Frontend by Shipping Every Day.
-          </h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-400 sm:text-lg">
-            A 30-day hands-on engineering log by <strong className="text-slate-200">Rishikesh Samant</strong>.
-            Every card below is a standalone typed React & Tailwind build deployed straight from a single monorepo.
+      <main className="mx-auto max-w-5xl px-5 py-14">
+        {/* Clean Editorial Hero */}
+        <section className="mb-12">
+          <p className="text-xs font-medium tracking-widest text-[#9aa0a6] uppercase">
+            React • TypeScript • Tailwind CSS v4
           </p>
 
-          {/* Progress Bar */}
-          <div className="mt-8 max-w-md">
-            <div className="mb-2 flex items-center justify-between text-sm">
-              <span className="font-medium text-slate-300">Challenge Progress</span>
-              <span className="font-semibold text-indigo-400">
-                {liveCount} / 30 Shipped ({Math.round((liveCount / 30) * 100)}%)
+          <h1 className="mt-3 max-w-2xl text-3xl font-medium tracking-tight text-[#f1f3f4] sm:text-5xl sm:leading-[1.15]">
+            30 Days. 30 Frontend Builds.
+          </h1>
+
+          <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#9aa0a6] sm:text-base">
+            A daily engineering log by <span className="text-[#e3e3e3]">Rishikesh Samant</span>.
+            Building core browser mechanics, typed components, and production UI patterns from scratch.
+          </p>
+
+          {/* Minimalist Progress Strip */}
+          <div className="mt-8 flex max-w-sm flex-col gap-2">
+            <div className="flex items-center justify-between text-xs text-[#9aa0a6]">
+              <span>Progress</span>
+              <span className="font-mono text-[#e3e3e3]">
+                {liveCount} / 30 shipped
               </span>
             </div>
-            <div className="h-2.5 w-full overflow-hidden rounded-full bg-slate-800">
+            <div className="h-1.5 w-full overflow-hidden rounded-full bg-[#1e1f20]">
               <div
-                className="h-full rounded-full bg-indigo-500 transition-all duration-500"
+                className="h-full rounded-full bg-[#e3e3e3] transition-all duration-500"
                 style={{ width: `${(liveCount / 30) * 100}%` }}
               />
             </div>
           </div>
         </section>
 
-        {/* Filter & Search Bar */}
-        <section className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        {/* Pill Filters & Search Bar */}
+        <section className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-wrap gap-2">
             {(['all', 1, 2, 3, 4] as const).map((week) => (
               <button
                 key={week}
                 onClick={() => setSelectedWeek(week)}
-                className={`rounded-lg px-3.5 py-2 text-sm font-medium transition ${
+                className={`rounded-full px-4 py-1.5 text-xs font-medium transition ${
                   selectedWeek === week
-                    ? 'bg-indigo-600 text-white shadow-md shadow-indigo-500/20'
-                    : 'border border-slate-800 bg-slate-900 text-slate-400 hover:border-slate-700 hover:text-slate-200'
+                    ? 'bg-[#e3e3e3] text-[#131314]'
+                    : 'border border-[#333537] bg-[#1e1f20] text-[#9aa0a6] hover:border-[#5f6368] hover:text-[#e3e3e3]'
                 }`}
               >
-                {week === 'all' ? 'All Weeks' : `Week ${week}`}
+                {week === 'all' ? 'All' : `Week ${week}`}
               </button>
             ))}
           </div>
 
-          <div className="relative w-full sm:w-72">
-            <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-500" />
+          <div className="relative w-full sm:w-64">
+            <Search className="pointer-events-none absolute top-1/2 left-3.5 h-3.5 w-3.5 -translate-y-1/2 text-[#9aa0a6]" />
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search projects or concepts..."
-              className="w-full rounded-lg border border-slate-800 bg-slate-900 py-2 pr-4 pl-9 text-sm text-slate-100 placeholder-slate-500 focus:border-indigo-500 focus:outline-none"
+              placeholder="Filter builds..."
+              className="w-full rounded-full border border-[#333537] bg-[#1e1f20] py-1.5 pr-4 pl-9 text-xs text-[#e3e3e3] placeholder-[#9aa0a6] transition focus:border-[#9aa0a6] focus:bg-[#282a2c] focus:outline-none"
             />
           </div>
         </section>
 
-        {/* Project Cards Grid */}
-        <section className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {/* Monochrome Bento Cards */}
+        <section className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
           {filteredProjects.map((project) => {
             const isLive = project.status === 'live';
             const liveUrl = `${import.meta.env.BASE_URL}projects/${project.folder}/`;
@@ -124,40 +124,39 @@ export function App() {
             return (
               <article
                 key={project.day}
-                className="group flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition hover:-translate-y-1 hover:border-indigo-500/50 hover:bg-slate-900"
+                className="group flex flex-col justify-between rounded-3xl border border-[#282a2c] bg-[#1e1f20] p-6 transition duration-200 hover:border-[#444746] hover:bg-[#242628]"
               >
                 <div>
+                  {/* Card Header */}
                   <div className="flex items-center justify-between">
-                    <span className="rounded-md bg-slate-800 px-2.5 py-1 font-mono text-xs font-semibold text-indigo-400">
+                    <span className="font-mono text-xs text-[#9aa0a6]">
                       DAY {String(project.day).padStart(2, '0')}
                     </span>
 
                     {isLive ? (
-                      <span className="inline-flex items-center gap-1 text-xs font-medium text-emerald-400">
-                        <CheckCircle2 className="h-3.5 w-3.5" />
+                      <span className="inline-flex items-center gap-1.5 text-[11px] font-medium text-[#e3e3e3]">
+                        <span className="h-1.5 w-1.5 rounded-full bg-[#e3e3e3]" />
                         Live
                       </span>
                     ) : (
-                      <span className="inline-flex items-center gap-1 text-xs font-medium text-slate-500">
-                        <Clock className="h-3.5 w-3.5" />
-                        Upcoming
-                      </span>
+                      <span className="text-[11px] text-[#757575]">Queued</span>
                     )}
                   </div>
 
-                  <h2 className="mt-4 text-lg font-bold text-white group-hover:text-indigo-300">
+                  {/* Title & Description */}
+                  <h2 className="mt-4 text-base font-medium leading-snug text-[#f1f3f4]">
                     {project.title}
                   </h2>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-400">
+                  <p className="mt-2 text-xs leading-relaxed text-[#9aa0a6]">
                     {project.description}
                   </p>
 
-                  {/* Concept Pills */}
+                  {/* Subtle Monochrome Tags */}
                   <div className="mt-4 flex flex-wrap gap-1.5">
                     {project.concepts.map((concept) => (
                       <span
                         key={concept}
-                        className="rounded-full border border-slate-800 bg-slate-950 px-2.5 py-0.5 text-xs text-slate-300"
+                        className="rounded-full bg-[#131314] px-2.5 py-1 text-[11px] text-[#9aa0a6]"
                       >
                         {concept}
                       </span>
@@ -165,31 +164,31 @@ export function App() {
                   </div>
                 </div>
 
-                {/* Action Links */}
-                <div className="mt-6 flex items-center gap-3 border-t border-slate-800/80 pt-4">
+                {/* Card Footer Actions */}
+                <div className="mt-6 flex items-center gap-2 pt-2">
                   {isLive ? (
                     <>
                       <a
                         href={liveUrl}
-                        className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-indigo-600 px-3 py-2 text-sm font-medium text-white transition hover:bg-indigo-500"
+                        className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-full bg-[#e3e3e3] px-4 py-2 text-xs font-medium text-[#131314] transition hover:bg-white"
                       >
-                        <span>Live Demo</span>
-                        <ExternalLink className="h-3.5 w-3.5" />
+                        <span>Open Build</span>
+                        <ArrowUpRight className="h-3.5 w-3.5" />
                       </a>
                       <a
                         href={sourceUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center justify-center rounded-lg border border-slate-700 bg-slate-800/60 p-2 text-slate-300 transition hover:border-slate-600 hover:text-white"
+                        className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#333537] bg-[#131314] text-[#9aa0a6] transition hover:border-[#5f6368] hover:text-[#e3e3e3]"
                         title="View Source Code"
                       >
-                        <Code2 className="h-4 w-4" />
+                        <Code2 className="h-3.5 w-3.5" />
                       </a>
                     </>
                   ) : (
-                    <span className="w-full rounded-lg border border-slate-800 bg-slate-950/60 py-2 text-center text-xs font-medium text-slate-500">
-                      Scheduled for Day {project.day}
-                    </span>
+                    <div className="w-full rounded-full border border-[#282a2c] bg-[#131314]/60 py-2 text-center text-[11px] text-[#757575]">
+                      Day {project.day}
+                    </div>
                   )}
                 </div>
               </article>
