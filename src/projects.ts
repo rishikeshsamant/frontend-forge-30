@@ -29,7 +29,7 @@ export const PROJECTS: ProjectItem[] = [
     folder: 'day-02',
     description: 'Bounded counter with custom step increments, action history log, and instant reset.',
     concepts: ['useState', 'ChangeEvent', 'Immutability'],
-    status: 'upcoming',
+    status: 'live',
   },
   {
     day: 3,
