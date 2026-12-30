@@ -38,7 +38,7 @@ export const PROJECTS: ProjectItem[] = [
     folder: 'day-03',
     description: 'Three-tier SaaS pricing comparison with a Monthly/Yearly 20% discount toggle.',
     concepts: ['CSS Grid', 'Union Types', '.map() Keys'],
-    status: 'upcoming',
+    status: 'live',
   },
   {
     day: 4,
