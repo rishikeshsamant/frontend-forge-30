@@ -47,7 +47,7 @@ export const PROJECTS: ProjectItem[] = [
     folder: 'day-04',
     description: 'Accessible FAQ accordion with real-time keyword filtering and single/multi-open modes.',
     concepts: ['ARIA Expanded', 'Controlled Inputs', '.filter()'],
-    status: 'upcoming',
+    status: 'live',
   },
   {
     day: 5,
