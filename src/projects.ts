@@ -50,15 +50,14 @@ export const PROJECTS: ProjectItem[] = [
     status: 'live',
   },
   {
-    day: '05',
+    day: 5,
+    week: 1,
     title: 'Filterable Tech Stack FAQ Accordion',
+    folder: 'day-05',
     description:
       'Searchable FAQ list with single or multi-open accordion modes, category filter pills, and ARIA attributes.',
-    tags: ['ARIA Expanded', 'Derived State', '.filter()'],
+    concepts: ['ARIA Expanded', 'Derived State', '.filter()'],
     status: 'live',
-    path: './projects/day-05/',
-    repoUrl:
-      'https://github.com/rishikeshsamant/frontend-forge-30/tree/main/projects/day-05',
   },
   
 ];
