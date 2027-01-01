@@ -49,5 +49,16 @@ export const PROJECTS: ProjectItem[] = [
     concepts: ['Union Types', 'Immutable CRUD', '.filter()'],
     status: 'live',
   },
+  {
+    day: '05',
+    title: 'Filterable Tech Stack FAQ Accordion',
+    description:
+      'Searchable FAQ list with single or multi-open accordion modes, category filter pills, and ARIA attributes.',
+    tags: ['ARIA Expanded', 'Derived State', '.filter()'],
+    status: 'live',
+    path: './projects/day-05/',
+    repoUrl:
+      'https://github.com/rishikeshsamant/frontend-forge-30/tree/main/projects/day-05',
+  },
   
 ];
