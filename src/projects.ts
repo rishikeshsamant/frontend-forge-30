@@ -59,5 +59,15 @@ export const PROJECTS: ProjectItem[] = [
     concepts: ['ARIA Expanded', 'Derived State', '.filter()'],
     status: 'live',
   },
+  {
+    day: 6,
+    week: 1,
+    title: 'Dynamic Color Palette & Contrast Checker',
+    folder: 'day-06',
+    description:
+      'Hex/RGB palette generator with lock toggles, WCAG contrast ratio badges, and one-click CSS variable export.',
+    concepts: ['Color Math', 'Dynamic Inline Styles', 'Clipboard API'],
+    status: 'live',
+  },
   
 ];
